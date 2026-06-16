@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дмитриев Сергей Иванович — врач травматолог-ортопед, Казань</title>
+<meta name="description" content="Дмитриев Сергей Иванович — врач травматолог-ортопед, миотерапевт, кинезиотерапевт. 24 года стажа, высшая категория. Лечение без лекарств и операций. Казань, ул. Чистопольская, 2.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue-50: #eff6ff;
+    --blue-100: #dbeafe;
+    --blue-500: #0ea5e9;
+    --blue-600: #0284c7;
+    --blue-700: #0369a1;
+    --blue-900: #0c4a6e;
+    --green-50: #ecfdf5;
+    --green-100: #d1fae5;
+    --green-500: #10b981;
+    --green-600: #059669;
+    --green-700: #047857;
+    --slate-900: #0f172a;
+    --slate-700: #334155;
+    --slate-500: #64748b;
+    --slate-300: #cbd5e1;
+    --slate-100: #f1f5f9;
+    --slate-50: #f8fafc;
+  }
+  * { font-family: 'Manrope', system-ui, sans-serif; }
+  html { scroll-behavior: smooth; }
+  body { color: var(--slate-900); background: #ffffff; overflow-x: hidden; }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #0369a1 0%, #047857 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero-bg {
+    background:
+      radial-gradient(ellipse 80% 60% at 90% 10%, rgba(16,185,129,0.10) 0%, transparent 60%),
+      radial-gradient(ellipse 70% 50% at 0% 90%, rgba(2,132,199,0.12) 0%, transparent 60%),
+      linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  }
+
+  .photo-frame {
+    position: relative;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow:
+      0 30px 60px -15px rgba(3,105,161,0.25),
+      0 10px 30px -10px rgba(0,0,0,0.1);
+  }
+  .photo-frame::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 60%, rgba(3,105,161,0.25) 100%);
+    z-index: 2;
+    pointer-events: none;
+  }
+  .photo-frame::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 30px;
+    padding: 2px;
+    background: linear-gradient(135deg, #0ea5e9, #10b981);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    z-index: 3;
+    pointer-events: none;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+    box-shadow: 0 10px 25px -8px rgba(2,132,199,0.5), inset 0 1px 0 rgba(255,255,255,0.2);
+    transition: all .3s cubic-bezier(.4,0,.2,1);
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px -8px rgba(2,132,199,0.6), inset 0 1px 0 rgba(255,255,255,0.25);
+  }
+  .btn-green {
+    background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+    box-shadow: 0 10px 25px -8px rgba(16,185,129,0.5), inset 0 1px 0 rgba(255,255,255,0.2);
+    transition: all .3s cubic-bezier(.4,0,.2,1);
+  }
+  .btn-green:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px -8px rgba(16,185,129,0.6), inset 0 1px 0 rgba(255,255,255,0.25);
+  }
+  .btn-ghost {
+    background: #ffffff;
+    border: 1.5px solid var(--slate-300);
+    transition: all .3s cubic-bezier(.4,0,.2,1);
+  }
+  .btn-ghost:hover {
+    border-color: var(--blue-600);
+    color: var(--blue-700);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -10px rgba(2,132,199,0.3);
+  }
+
+  .card {
+    background: #ffffff;
+    border: 1px solid var(--slate-100);
+    border-radius: 20px;
+    transition: all .4s cubic-bezier(.4,0,.2,1);
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #0ea5e9, #10b981);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .4s ease;
+  }
+  .card:hover {
+    transform: translateY(-6px);
+    border-color: var(--blue-100);
+    box-shadow: 0 24px 48px -16px rgba(3,105,161,0.18), 0 8px 16px -8px rgba(0,0,0,0.06);
+  }
+  .card:hover::before { transform: scaleX(1); }
+
+  .icon-circle {
+    width: 56px; height: 56px;
+    border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #e0f2fe 0%, #d1fae5 100%);
+    color: var(--blue-700);
+    transition: all .4s ease;
+  }
+  .card:hover .icon-circle {
+    background: linear-gradient(135deg, #0284c7 0%, #047857 100%);
+    color: #fff;
+    transform: scale(1.08) rotate(-3deg);
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .8s ease, transform .8s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .stat-number {
+    background: linear-gradient(135deg, #0284c7 0%, #10b981 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .header-scrolled {
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 4px 24px -8px rgba(0,0,0,0.08);
+    border-bottom: 1px solid var(--slate-100);
+  }
+
+  .nav-link {
+    position: relative;
+    color: var(--slate-700);
+    font-weight: 500;
+    transition: color .2s;
+  }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px; left: 0;
+    width: 0; height: 2px;
+    background: linear-gradient(90deg, #0284c7, #10b981);
+    transition: width .3s ease;
+  }
+  .nav-link:hover { color: var(--blue-700); }
+  .nav-link:hover::after { width: 100%; }
+
+  .method-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+    border: 1px solid var(--slate-100);
+    transition: all .4s ease;
+  }
+  .method-card:hover {
+    border-color: var(--green-100);
+    box-shadow: 0 20px 40px -16px rgba(16,185,129,0.2);
+    transform: translateY(-4px);
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .review-card {
+    background: #ffffff;
+    border: 1px solid var(--slate-100);
+    border-radius: 20px;
+    padding: 28px;
+    transition: all .4s ease;
+    position: relative;
+  }
+  .review-card:hover {
+    box-shadow: 0 24px 48px -16px rgba(3,105,161,0.15);
+    transform: translateY(-4px);
+    border-color: var(--blue-100);
+  }
+  .review-card .quote-mark {
+    position: absolute;
+    top: 20px; right: 24px;
+    font-size: 64px;
+    line-height: 1;
+    color: var(--blue-100);
+    font-family: Georgia, serif;
+    pointer-events: none;
+  }
+
+  .star { color: #f59e0b; }
+
+  .contact-card {
+    background: linear-gradient(135deg, #f0f9ff 0%, #ecfdf5 100%);
+    border: 1px solid var(--blue-100);
+    border-radius: 24px;
+  }
+
+  .pulse-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: #10b981;
+    box-shadow: 0 0 0 0 rgba(16,185,129,0.7);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(16,185,129,0.7); }
+    70% { box-shadow: 0 0 0 12px rgba(16,185,129,0); }
+    100% { box-shadow: 0 0 0 0 rgba(16,185,129,0); }
+  }
+
+  .float-anim { animation: float 6s ease-in-out infinite; }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+
+  .mobile-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .4s ease;
+  }
+  .mobile-menu.open { max-height: 400px; }
+
+  .deco-blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.5;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  ::selection { background: #0284c7; color: #fff; }
+
+  .timeline-line {
+    background: linear-gradient(180deg, #0284c7 0%, #10b981 100%);
+  }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- HEADER -->
+<header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 md:h-20">
+      <a href="#hero" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-600 to-emerald-600 flex items-center justify-center text-white font-bold text-lg shadow-lg">Д</div>
+        <div class="hidden sm:block">
+          <div class="font-bold text-slate-900 leading-tight">Сергей Дмитриев</div>
+          <div class="text-xs text-slate-500 leading-tight">Травматолог-ортопед · Казань</div>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="#help" class="nav-link">С чем помогаю</a>
+        <a href="#method" class="nav-link">Методика</a>
+        <a href="#experience" class="nav-link">Опыт</a>
+        <a href="#reviews" class="nav-link">Отзывы</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="tel:+89046610952" class="hidden sm:inline-flex btn-primary text-white px-5 py-2.5 rounded-xl font-semibold text-sm">Позвонить</a>
+        <button id="menuBtn" class="lg:hidden w-10 h-10 flex items-center justify-center rounded-xl border border-slate-200 text-slate-700">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="mobile-menu lg:hidden">
+      <div class="py-4 space-y-2 bg-white rounded-2xl mt-2 mb-4 px-4 shadow-lg border border-slate-100">
+        <a href="#help" class="block py-2.5 text-slate-700 font-medium hover:text-sky-700">С чем помогаю</a>
+        <a href="#method" class="block py-2.5 text-slate-700 font-medium hover:text-sky-700">Методика</a>
+        <a href="#experience" class="block py-2.5 text-slate-700 font-medium hover:text-sky-700">Опыт</a>
+        <a href="#reviews" class="block py-2.5 text-slate-700 font-medium hover:text-sky-700">Отзывы</a>
+        <a href="#contacts" class="block py-2.5 text-slate-700 font-medium hover:text-sky-700">Контакты</a>
+        <a href="tel:+89046610952" class="block btn-primary text-white text-center py-3 rounded-xl font-semibold mt-2">Позвонить</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="hero-bg pt-28 md:pt-36 pb-16 md:pb-24 relative overflow-hidden">
+  <div class="deco-blob" style="width:400px;height:400px;background:#0ea5e9;top:-100px;right:-100px;"></div>
+  <div class="deco-blob" style="width:300px;height:300px;background:#10b981;bottom:-50px;left:-50px;"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <!-- Text -->
+      <div class="reveal">
+        <div class="badge bg-emerald-50 text-emerald-700 mb-6">
+          <span class="pulse-dot"></span>
+          Принимает пациентов в Казани
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.05] tracking-tight mb-6">
+          Дмитриев <br class="hidden sm:block">
+          <span class="gradient-text">Сергей Иванович</span>
+        </h1>
+        <p class="text-lg md:text-xl text-slate-600 font-medium mb-4 leading-relaxed">
+          Врач травматолог-ортопед, миотерапевт, кинезиотерапевт
+        </p>
+        <p class="text-base md:text-lg text-slate-500 mb-8 leading-relaxed max-w-xl">
+          <span class="font-semibold text-slate-700">24 года стажа, высшая категория.</span> Лечение заболеваний опорно-двигательного аппарата без лекарств и операций.
+        </p>
+
+        <div class="flex flex-wrap gap-3 mb-8">
+          <a href="tel:+89046610952" class="btn-primary text-white px-6 py-3.5 rounded-xl font-semibold flex items-center gap-2">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z"/></svg>
+            Позвонить
+          </a>
+          <a href="https://t.me/doc_Sergei_Dmitriev" target="_blank" rel="noopener" class="btn-green text-white px-6 py-3.5 rounded-xl font-semibold flex items-center gap-2">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+            Написать в Telegram
+          </a>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
+          <div class="flex items-center gap-2 text-slate-600">
+            <svg width="18" height="18" class="text-sky-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke-linejoin="round"/></svg>
+            <span>Высшая категория</span>
+          </div>
+          <div class="flex items-center gap-2 text-slate-600">
+            <svg width="18" height="18" class="text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Без лекарств и операций</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photo -->
+      <div class="reveal relative">
+        <div class="photo-frame max-w-md mx-auto float-anim">
+          <img src="1.jpg" 
+               alt="Дмитриев Сергей Иванович — врач травматолог-ортопед" 
+               class="w-full h-[520px] sm:h-[600px] object-cover object-top"
+               onerror="this.src='https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=900&q=80&auto=format&fit=crop'">
+        </div>
+        <!-- Floating card -->
+        <div class="absolute -bottom-4 -left-2 sm:-left-6 bg-white rounded-2xl shadow-xl p-4 border border-slate-100 z-10 max-w-[200px]">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-sky-500 to-emerald-500 flex items-center justify-center text-white font-bold text-xl">24</div>
+            <div>
+              <div class="text-xs text-slate-500">года практики</div>
+              <div class="font-bold text-slate-900 text-sm">в травматологии</div>
+            </div>
+          </div>
+        </div>
+        <div class="absolute -top-3 -right-2 sm:-right-4 bg-white rounded-2xl shadow-xl px-4 py-3 border border-slate-100 z-10 hidden sm:block">
+          <div class="flex items-center gap-2">
+            <div class="flex -space-x-1">
+              <div class="w-7 h-7 rounded-full bg-sky-100 border-2 border-white flex items-center justify-center text-xs">★</div>
+              <div class="w-7 h-7 rounded-full bg-emerald-100 border-2 border-white flex items-center justify-center text-xs">★</div>
+              <div class="w-7 h-7 rounded-full bg-amber-100 border-2 border-white flex items-center justify-center text-xs">★</div>
+            </div>
+            <div class="text-xs">
+              <div class="font-bold text-slate-900">5.0</div>
+              <div class="text-slate-500">отзывы</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<section class="border-y border-slate-100 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+      <div class="text-center reveal">
+        <div class="stat-number text-4xl md:text-5xl font-extrabold mb-1" data-count="24">24</div>
+        <div class="text-sm text-slate-500 font-medium">года стажа</div>
+      </div>
+      <div class="text-center reveal">
+        <div class="stat-number text-4xl md:text-5xl font-extrabold mb-1">Высшая</div>
+        <div class="text-sm text-slate-500 font-medium">категория</div>
+      </div>
+      <div class="text-center reveal">
+        <div class="stat-number text-4xl md:text-5xl font-extrabold mb-1" data-count="5000">0</div>
+        <div class="text-sm text-slate-500 font-medium">пациентов</div>
+      </div>
+      <div class="text-center reveal">
+        <div class="stat-number text-4xl md:text-5xl font-extrabold mb-1">0</div>
+        <div class="text-sm text-slate-500 font-medium">операций и таблеток</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЧЕМ ПОМОГАЮ -->
+<section id="help" class="py-20 md:py-28 relative">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <span class="badge bg-sky-50 text-sky-700 mb-4">Направления</span>
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-4 tracking-tight">С чем <span class="gradient-text">помогаю</span></h2>
+      <p class="text-slate-500 text-lg">Лечение широкого спектра проблем опорно-двигательного аппарата мягкими, безоперационными методиками</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="card p-7 reveal">
+        <div class="icon-circle mb-5">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM12 8v4l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="text-xl font-bold mb-2">Боль в спине</h3>
+        <p class="text-slate-500 leading-relaxed">Острая и хроническая боль в пояснице, грудном и шейном отделах. Снятие болевого синдрома и устранение причины.</p>
+      </div>
+
+      <div class="card p-7 reveal">
+        <div class="icon-circle mb-5">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 10v6m11-11h-6M7 12H1m17.07-7.07l-4.24 4.24M9.17 14.83l-4.24 4.24m0-14.14l4.24 4.24m5.66 5.66l4.24 4.24" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="text-xl font-bold mb-2">Боль в суставах</h3>
+        <p class="text-slate-500 leading-relaxed">Коленные, тазобедренные, плечевые суставы. Восстановление подвижности и снятие воспаления без лекарств.</p>
+      </div>
+
+      <div class="card p-7 reveal">
+        <div class="icon-circle mb-5">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18" stroke-linecap="round"/><circle cx="7" cy="6" r="1.5" fill="currentColor"/><circle cx="14" cy="12" r="1.5" fill="currentColor"/><circle cx="9" cy="18" r="1.5" fill="currentColor"/></svg>
+        </div>
+        <h3 class="text-xl font-bold mb-2">Грыжи дисков</h3>
+        <p class="text-slate-500 leading-relaxed">Грыжи и протрузии межпозвонковых дисков. Купирование боли, восстановление биомеханики позвоночника.</p>
+      </div>
+
+      <div class="card p-7 reveal">
+        <div class="icon-circle mb-5">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" stroke-linecap="round"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="text-xl font-bold mb-2">Артрозы</h3>
+        <p class="text-slate-500 leading-relaxed">Деформирующий артроз суставов. Замедление разрушения хряща, улучшение питания и подвижности сустава.</p>
+      </div>
+
+      <div class="card p-7 reveal">
+        <div class="icon-circle mb-5">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M5 8l7-6 7 6M5 16l7 6 7-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="text-xl font-bold mb-2">Нарушение осанки</h3>
+        <p class="text-slate-500 leading-relaxed">Сколиоз, кифоз, плоская спина. Коррекция у взрослых и детей, формирование правильного мышечного корсета.</p>
+      </div>
+
+      <div class="card p-7 reveal">
+        <div class="icon-circle mb-5">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="text-xl font-bold mb-2">Реабилитация</h3>
+        <p class="text-slate-500 leading-relaxed">Восстановление после травм и операций. Возвращение к полноценной жизни и двигательной активности.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- МЕТОДИКА -->
+<section id="method" class="py-20 md:py-28 bg-gradient-to-b from-slate-50 to-white relative overflow-hidden">
+  <div class="deco-blob" style="width:500px;height:500px;background:#10b981;top:50%;left:-200px;opacity:0.15;"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <span class="badge bg-emerald-50 text-emerald-700 mb-4">Подход</span>
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-4 tracking-tight">Методика <span class="gradient-text">лечения</span></h2>
+      <p class="text-slate-500 text-lg">Комплексный подход, направленный на причину, а не на симптомы. Без таблеток и хирургического вмешательства.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 mb-10">
+      <div class="method-card p-8 rounded-2xl reveal">
+        <div class="flex items-start gap-5">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-500 to-sky-700 flex items-center justify-center text-white flex-shrink-0 shadow-lg">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" stroke-linecap="round"/><path d="M8 12c2 2 6 2 8 0M9 9h.01M15 9h.01" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Миотерапия</h3>
+            <p class="text-slate-500 leading-relaxed">Лечебное воздействие на мышечную систему. Снятие спазмов, восстановление тонуса и эластичности мышц, устранение триггерных точек, вызывающих боль.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="method-card p-8 rounded-2xl reveal">
+        <div class="flex items-start gap-5">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center text-white flex-shrink-0 shadow-lg">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Кинезиотерапия</h3>
+            <p class="text-slate-500 leading-relaxed">Лечение движением. Индивидуально подобранные упражнения восстанавливают правильные двигательные стереотипы и укрепляют мышечный корсет.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="method-card p-8 rounded-2xl reveal">
+        <div class="flex items-start gap-5">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-500 to-emerald-600 flex items-center justify-center text-white flex-shrink-0 shadow-lg">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6.5 6.5h11v11h-11z"/><path d="M21 21l-3-3M3 3l3 3M3 21l3-3M21 3l-3 3" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Лечебные упражнения</h3>
+            <p class="text-slate-500 leading-relaxed">Авторские комплексы упражнений для домашней практики. Закрепляют результат лечения и поддерживают здоровье позвоночника и суставов.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="method-card p-8 rounded-2xl reveal">
+        <div class="flex items-start gap-5">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-500 to-sky-600 flex items-center justify-center text-white flex-shrink-0 shadow-lg">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Без лекарств и операций</h3>
+            <p class="text-slate-500 leading-relaxed">Лечение опирается на естественные резервы организма. Никаких обезболивающих на постоянной основе и рискованных хирургических вмешательств.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal bg-gradient-to-r from-sky-600 to-emerald-600 rounded-3xl p-8 md:p-12 text-white relative overflow-hidden">
+      <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 20% 50%, white 1px, transparent 1px); background-size: 30px 30px;"></div>
+      <div class="relative z-10 grid md:grid-cols-3 gap-8 items-center">
+        <div class="md:col-span-2">
+          <h3 class="text-2xl md:text-3xl font-bold mb-3">Запишитесь на первичный приём</h3>
+          <p class="text-sky-50 text-lg">Проведу диагностику, поставлю диагноз и составлю индивидуальный план лечения. Первичная консультация — основа успешного результата.</p>
+        </div>
+        <div class="flex flex-col gap-3">
+          <a href="tel:+89046610952" class="bg-white text-sky-700 hover:bg-sky-50 px-6 py-4 rounded-xl font-bold text-center transition-all flex items-center justify-center gap-2">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z"/></svg>
+            Позвонить
+          </a>
+          <a href="https://t.me/doc_Sergei_Dmitriev" target="_blank" rel="noopener" class="bg-emerald-500 hover:bg-emerald-400 text-white px-6 py-4 rounded-xl font-bold text-center transition-all flex items-center justify-center gap-2">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+            Telegram
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ОПЫТ -->
+<section id="experience" class="py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="reveal">
+        <span class="badge bg-sky-50 text-sky-700 mb-4">Опыт</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold mb-6 tracking-tight">24 года <span class="gradient-text">практики</span></h2>
+        <p class="text-slate-600 text-lg leading-relaxed mb-8">
+          За четверть века работы я помог тысячам пациентов вернуться к активной жизни без боли. Высшая квалификационная категория подтверждает глубокую экспертизу в диагностике и лечении заболеваний опорно-двигательного аппарата.
+        </p>
+
+        <div class="space-y-5">
+          <div class="flex gap-4 items-start">
+            <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h4 class="font-bold mb-1">Высшая квалификационная категория</h4>
+              <p class="text-slate-500 text-sm">Присвоена за высокий профессионализм и результаты работы.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.42a12 12 0 01.84 6.42L12 21l-7-3.42a12 12 0 01.84-6.42L12 14z" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h4 class="font-bold mb-1">Непрерывное развитие</h4>
+              <p class="text-slate-500 text-sm">Регулярное повышение квалификации, освоение современных методик реабилитации.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m6-1.13a4 4 0 10-4-4 4 4 0 004 4z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h4 class="font-bold mb-1">Индивидуальный подход</h4>
+              <p class="text-slate-500 text-sm">Каждому пациенту — персональная программа лечения с учётом особенностей и образа жизни.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://prodoctorov.ru/kazan/vrach/191680-dmitriev/" target="_blank" rel="noopener" class="btn-ghost inline-flex items-center gap-2 mt-8 px-6 py-3 rounded-xl font-semibold text-slate-700">
+          Профиль на ProDoctorov
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <!-- Timeline visual -->
+      <div class="reveal">
+        <div class="relative pl-8">
+          <div class="absolute left-2 top-2 bottom-2 w-1 timeline-line rounded-full"></div>
+
+          <div class="relative mb-8">
+            <div class="absolute -left-7 top-1 w-5 h-5 rounded-full bg-sky-500 border-4 border-white shadow-md"></div>
+            <div class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm">
+              <div class="text-sky-600 font-bold text-sm mb-1">Начало пути</div>
+              <h4 class="font-bold text-lg mb-2">Медицинское образование</h4>
+              <p class="text-slate-500 text-sm">Базовое медицинское образование по специальности «Лечебное дело», интернатура по травматологии и ортопедии.</p>
+            </div>
+          </div>
+
+          <div class="relative mb-8">
+            <div class="absolute -left-7 top-1 w-5 h-5 rounded-full bg-emerald-500 border-4 border-white shadow-md"></div>
+            <div class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm">
+              <div class="text-emerald-600 font-bold text-sm mb-1">Практика</div>
+              <h4 class="font-bold text-lg mb-2">Активная клиническая работа</h4>
+              <p class="text-slate-500 text-sm">Многолетняя работа с пациентами с заболеваниями опорно-двигательного аппарата, освоение мануальных техник.</p>
+            </div>
+          </div>
+
+          <div class="relative mb-8">
+            <div class="absolute -left-7 top-1 w-5 h-5 rounded-full bg-sky-500 border-4 border-white shadow-md"></div>
+            <div class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm">
+              <div class="text-sky-600 font-bold text-sm mb-1">Высшая категория</div>
+              <h4 class="font-bold text-lg mb-2">Подтверждённая экспертиза</h4>
+              <p class="text-slate-500 text-sm">Присвоение высшей квалификационной категории за результаты работы и профессиональные знания.</p>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div class="absolute -left-7 top-1 w-5 h-5 rounded-full bg-emerald-500 border-4 border-white shadow-md ring-4 ring-emerald-100"></div>
+            <div class="bg-gradient-to-br from-sky-50 to-emerald-50 border border-emerald-100 rounded-2xl p-6">
+              <div class="text-emerald-700 font-bold text-sm mb-1">Сегодня</div>
+              <h4 class="font-bold text-lg mb-2">Приём в центре «Здоровая спина»</h4>
+              <p class="text-slate-600 text-sm">Помогаю пациентам вернуться к активной жизни без боли, лекарств и операций.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section id="reviews" class="py-20 md:py-28 bg-gradient-to-b from-white to-slate-50 relative overflow-hidden">
+  <div class="deco-blob" style="width:400px;height:400px;background:#0ea5e9;top:0;right:-100px;opacity:0.12;"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <span class="badge bg-amber-50 text-amber-700 mb-4">Отзывы пациентов</span>
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-4 tracking-tight">Что говорят <span class="gradient-text">пациенты</span></h2>
+      <p class="text-slate-500 text-lg">Реальные истории людей, которые вернулись к жизни без боли</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="review-card reveal">
+        <span class="quote-mark">"</span>
+        <div class="flex gap-1 mb-4">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="text-slate-600 leading-relaxed mb-6 relative z-10">Пришла с сильной болью в пояснице, не могла разогнуться. Сергей Иванович внимательно осмотрел, объяснил причину и назначил лечение. Через несколько сеансов миотерапии боль ушла. Спасибо за профессионализм!</p>
+        <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+          <div class="w-11 h-11 rounded-full bg-gradient-to-br from-sky-400 to-sky-600 flex items-center justify-center text-white font-bold">А</div>
+          <div>
+            <div class="font-bold">Анна М.</div>
+            <div class="text-xs text-slate-500">Пациент · Казань</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <span class="quote-mark">"</span>
+        <div class="flex gap-1 mb-4">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="text-slate-600 leading-relaxed mb-6 relative z-10">После травмы колена думал, что спорт закончился. Сергей Иванович подобрал упражнения кинезиотерапии, и через пару месяцев я снова на тренировках. Очень грамотный и внимательный врач.</p>
+        <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+          <div class="w-11 h-11 rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center text-white font-bold">И</div>
+          <div>
+            <div class="font-bold">Игорь П.</div>
+            <div class="text-xs text-slate-500">Пациент · Казань</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <span class="quote-mark">"</span>
+        <div class="flex gap-1 mb-4">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="text-slate-600 leading-relaxed mb-6 relative z-10">Дочка жаловалась на боли в спине из-за сколиоза. Сергей Иванович составил комплекс упражнений, контролировал прогресс. За полгода осанка заметно улучшилась. Очень благодарны!</p>
+        <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+          <div class="w-11 h-11 rounded-full bg-gradient-to-br from-sky-400 to-emerald-500 flex items-center justify-center text-white font-bold">Е</div>
+          <div>
+            <div class="font-bold">Елена С.</div>
+            <div class="text-xs text-slate-500">Пациент · Казань</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <span class="quote-mark">"</span>
+        <div class="flex gap-1 mb-4">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="text-slate-600 leading-relaxed mb-6 relative z-10">Грыжа диска, врачи предлагали операцию. Решил попробовать консервативное лечение у Сергея Ивановича. Через несколько месяцев — без боли, операция не понадобилась. Рекомендую всем!</p>
+        <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+          <div class="w-11 h-11 rounded-full bg-gradient-to-br from-emerald-400 to-sky-600 flex items-center justify-center text-white font-bold">М</div>
+          <div>
+            <div class="font-bold">Михаил К.</div>
+            <div class="text-xs text-slate-500">Пациент · Казань</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <span class="quote-mark">"</span>
+        <div class="flex gap-1 mb-4">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="text-slate-600 leading-relaxed mb-6 relative z-10">Долгие годы мучил остеохондроз. Сергей Иванович не просто снял боль, но и научил, как правильно двигаться, чтобы проблема не возвращалась. Подход через упражения — это работает!</p>
+        <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+          <div class="w-11 h-11 rounded-full bg-gradient-to-br from-sky-500 to-emerald-600 flex items-center justify-center text-white font-bold">О</div>
+          <div>
+            <div class="font-bold">Ольга В.</div>
+            <div class="text-xs text-slate-500">Пациент · Казань</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <span class="quote-mark">"</span>
+        <div class="flex gap-1 mb-4">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="text-slate-600 leading-relaxed mb-6 relative z-10">Профессионал высшего класса. Пришёл с артрозом колена — думал, что вариантов нет. Сергей Иванович подобрал лечение, и сустав стал двигаться значительно лучше. Без таблеток и уколов!</p>
+        <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+          <div class="w-11 h-11 rounded-full bg-gradient-to-br from-emerald-500 to-sky-500 flex items-center justify-center text-white font-bold">Р</div>
+          <div>
+            <div class="font-bold">Рустам А.</div>
+            <div class="text-xs text-slate-500">Пациент · Казань</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-12 reveal">
+      <a href="https://prodoctorov.ru/kazan/vrach/191680-dmitriev/" target="_blank" rel="noopener" class="btn-ghost inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-slate-700">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Все отзывы на ProDoctorov
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section id="contacts" class="py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+      <span class="badge bg-emerald-50 text-emerald-700 mb-4">Контакты</span>
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-4 tracking-tight">Где <span class="gradient-text">принимаю</span></h2>
+      <p class="text-slate-500 text-lg">Запишитесь на приём удобным способом — отвечаю быстро</p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-8">
+      <!-- Contact info -->
+      <div class="contact-card p-8 md:p-10 reveal">
+        <div class="mb-8">
+          <div class="flex items-center gap-2 text-emerald-700 mb-3">
+            <span class="pulse-dot"></span>
+            <span class="font-semibold text-sm">Приём ведётся</span>
+          </div>
+          <h3 class="text-2xl md:text-3xl font-bold mb-2">Медицинский центр «Здоровая спина»</h3>
+          <p class="text-slate-600">Современная клиника с оснащением для диагностики и лечения заболеваний опорно-двигательного аппарата.</p>
+        </div>
+
+        <div class="space-y-5 mb-8">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-white text-sky-700 flex items-center justify-center flex-shrink-0 shadow-sm">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.5"/></svg>
+            </div>
+            <div>
+              <div class="text-sm text-slate-500 mb-1">Адрес</div>
+              <div class="font-bold text-lg">г. Казань, ул. Чистопольская, 2</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-white text-sky-700 flex items-center justify-center flex-shrink-0 shadow-sm">
+              <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z"/></svg>
+            </div>
+            <div>
+              <div class="text-sm text-slate-500 mb-1">Телефон</div>
+              <a href="tel:+89046610952" class="font-bold text-lg hover:text-sky-700 transition">8-904-661-09-52</a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-white text-emerald-700 flex items-center justify-center flex-shrink-0 shadow-sm">
+              <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+            </div>
+            <div>
+              <div class="text-sm text-slate-500 mb-1">Telegram</div>
+              <a href="https://t.me/doc_Sergei_Dmitriev" target="_blank" rel="noopener" class="font-bold text-lg hover:text-emerald-700 transition">@doc_Sergei_Dmitriev</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <a href="tel:+89046610952" class="btn-primary text-white py-4 rounded-xl font-bold flex items-center justify-center gap-2">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z"/></svg>
+            Позвонить
+          </a>
+          <a href="https://t.me/doc_Sergei_Dmitriev" target="_blank" rel="noopener" class="btn-green text-white py-4 rounded-xl font-bold flex items-center justify-center gap-2">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+            Telegram
+          </a>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="reveal rounded-3xl overflow-hidden border border-slate-200 shadow-lg min-h-[400px]">
+        <iframe
+          src="https://yandex.ru/map-widget/v1/?ll=49.122070%2C55.788620&mode=search&text=%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C%2C%20%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%2C%202&z=16"
+          width="100%" height="100%" frameborder="0" style="min-height: 480px; border: 0;" allowfullscreen="true"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-slate-900 text-slate-300 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-3 gap-10 mb-10">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 to-emerald-500 flex items-center justify-center text-white font-bold text-lg">Д</div>
+          <div>
+            <div class="font-bold text-white leading-tight">Дмитриев Сергей Иванович</div>
+            <div class="text-xs text-slate-400 leading-tight">Травматолог-ортопед · Казань</div>
+          </div>
+        </div>
+        <p class="text-sm text-slate-400 leading-relaxed">Лечение заболеваний опорно-двигательного аппарата без лекарств и операций. 24 года стажа, высшая категория.</p>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-4">Навигация</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#help" class="hover:text-sky-400 transition">С чем помогаю</a></li>
+          <li><a href="#method" class="hover:text-sky-400 transition">Методика</a></li>
+          <li><a href="#experience" class="hover:text-sky-400 transition">Опыт</a></li>
+          <li><a href="#reviews" class="hover:text-sky-400 transition">Отзывы</a></li>
+          <li><a href="#contacts" class="hover:text-sky-400 transition">Контакты</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-4">Контакты</h4>
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-start gap-2">
+            <svg width="16" height="16" class="text-sky-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.5"/></svg>
+            <span>г. Казань, ул. Чистопольская, 2<br>Медцентр «Здоровая спина»</span>
+          </li>
+          <li>
+            <a href="tel:+89046610952" class="flex items-center gap-2 hover:text-sky-400 transition">
+              <svg width="16" height="16" class="text-sky-400 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z"/></svg>
+              8-904-661-09-52
+            </a>
+          </li>
+          <li>
+            <a href="https://t.me/doc_Sergei_Dmitriev" target="_blank" rel="noopener" class="flex items-center gap-2 hover:text-emerald-400 transition">
+              <svg width="16" height="16" class="text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+              @doc_Sergei_Dmitriev
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+      <div>© 2024 Дмитриев Сергей Иванович. Все права защищены.</div>
+      <div>Лицензия медицинского центра «Здоровая спина»</div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING CTA (mobile) -->
+<div class="fixed bottom-4 left-4 right-4 z-40 sm:hidden">
+  <div class="flex gap-2 bg-white/95 backdrop-blur-lg p-2 rounded-2xl shadow-2xl border border-slate-100">
+    <a href="tel:+89046610952" class="flex-1 btn-primary text-white py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-1.5">
+      <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z"/></svg>
+      Позвонить
+    </a>
+    <a href="https://t.me/doc_Sergei_Dmitriev" target="_blank" rel="noopener" class="flex-1 btn-green text-white py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-1.5">
+      <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+      Telegram
+    </a>
+  </div>
+</div>
+
+<script>
+  // Header scroll effect
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 20) {
+      header.classList.add('header-scrolled');
+    } else {
+      header.classList.remove('header-scrolled');
+    }
+  });
+
+  // Mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+  });
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  });
+
+  // Reveal on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        // Animate counters
+        const counter = entry.target.querySelector('[data-count]');
+        if (counter && !counter.dataset.animated) {
+          counter.dataset.animated = 'true';
+          animateCounter(counter);
+        }
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Counter animation
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.count);
+    if (!target) return;
+    const duration = 1800;
+    const start = performance.now();
+    function update(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const value = Math.floor(eased * target);
+      el.textContent = value.toLocaleString('ru-RU');
+      if (progress < 1) requestAnimationFrame(update);
+      else el.textContent = target.toLocaleString('ru-RU') + (target >= 1000 ? '+' : '');
+    }
+    requestAnimationFrame(update);
+  }
+
+  // Smooth offset for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 80;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
